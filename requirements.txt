@@ -1,0 +1,11 @@
+# Core skill: ZERO runtime dependencies (pure Python stdlib).
+# The offline pipeline, eval harness, tests and demo all run with no installs.
+
+# Optional — only for production model providers:
+# anthropic>=0.40        # generation + judge via Claude (scripts ... --llm claude)
+# voyageai / cohere      # multilingual embeddings (see references/models.md)
+# psycopg[binary]        # pgvector adapter (see references/adapters.md)
+# pinecone-client / weaviate-client / pymilvus  # other vector stores
+
+# Dev (optional — tests also run via `python tests/run_tests.py` without it):
+# pytest>=8
